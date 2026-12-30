@@ -1,0 +1,17 @@
+{
+    "URL" : "http://127.0.0.1/orangehrm-2.5.0.2/login.php",
+    "XUN" : "//input[@type='text']",
+    "XPWD" : "//input[@type='password']",
+    "XSUB" : "//input[@type='Submit']",
+    "XPIM" : "li#pim",
+    "XADD" : "//span[text()='Add Employee']",
+    "XFRAME" : "iframe#rightMenu",
+    "XID" : "//input[@name='txtEmployeeId']",
+    "XFIRST" : "//input[@name='txtEmpFirstName']",
+    "XLAST" : "//input[@name='txtEmpLastName']",
+    "XMID" : "//input[@name='txtEmpMiddleName']",
+    "XNICK" : "//input[@name='txtEmpNickName']",
+    "XPHOTO" : "//input[@name='photofile']",
+    "XSAVE" : "input#btnEdit",
+    "XBACK" : "input.backbutton"
+}
